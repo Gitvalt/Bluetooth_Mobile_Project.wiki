@@ -7,5 +7,5 @@ Tavoitteena on toteuttaa Android sovellus, joka hallitsee pyhton-ohjelmakielell√
 
 
 # Projekti tiimin j√§senet:
-Antti Tuovinen
-Valtteri Seuranen
+* Antti Tuovinen
+* Valtteri Seuranen
