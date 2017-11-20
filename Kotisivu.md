@@ -8,10 +8,9 @@ https://github.com/Gitvalt/androidDevResearchProject
 
 # Wikin sisältö:
 * [Projektin suunnitelma](https://github.com/Gitvalt/Bluetooth_Mobile_Project/blob/master/Documents/suunnitelma.pdf)
-* [Projektin työnkulku]()
-* []()
+* [Projektin työnkulku](https://github.com/Gitvalt/Bluetooth_Mobile_Project/wiki/Projektin_tyonkulku)
 
 
 # Projekti tiimin jäsenet:
-* Antti Tuovinen
-* Valtteri Seuranen
+* Antti Tuovinen, K2470
+* Valtteri Seuranen, K1967
