@@ -17,6 +17,11 @@ Viestin lukeminen ja lähettäminen puhelimen ja valokuvakehyksen välillä toim
 Kuvien lähettäminen ja vastaanottaminen vielä ei ole toiminnassa, mutta kuvien ottaminen ja galleriasta hakeminen toimii. Python-palvelin osuus on vielä suurrimilta osin kesken ja seuraavaksi työnalla. Todennäköisesti joudumme siirtämään viikon 47 tavoitetta "python käyttöliittymä valmiina" eteenpäin viikolle 48.
 
 ## VKO 47
+Tällä viikolla työn kehittäminen jäi vähäiseksi. Työn Powerpoint-esitelmän tekeminen aloitettiin ja python-käyttöliittymän toteuttamista suunniteltiin. Ensiviikolla tarkoituksena saada käyttöliittymää valmiiksi ja aloittaa projektin loppudokumentaation tekeminen.
+
 ## VKO 48
+
 ## VKO 49
+
 ## VKO 50
+Projektin palautus ja seminaariesielmä
