@@ -20,8 +20,13 @@ Kuvien lähettäminen ja vastaanottaminen vielä ei ole toiminnassa, mutta kuvie
 Tällä viikolla työn kehittäminen jäi vähäiseksi. Työn Powerpoint-esitelmän tekeminen aloitettiin ja python-käyttöliittymän toteuttamista suunniteltiin. Ensiviikolla tarkoituksena saada käyttöliittymää valmiiksi ja aloittaa projektin loppudokumentaation tekeminen.
 
 ## VKO 48
+Tällä viikolla olemme keskittyneet Python-osuuteen. Tkinter moduulia käyttäen kuvien näyttäminen tällä hetkellä toimii.
+Projektin dokumentaation ja esityksen tekeminen jatkui.
 
 ## VKO 49
+Kuvien lataaminen puhelimelta ja bittijonon muuttaminen png kuvaksi valokuvakehyksessä toimii. Korjattiin muutama bugi python osuudesta ja paranneltiin puhelimen ja valokuvakehyksen välistä kommunikaatiota. Puhelin osuuteen tehtiin muutama käyttöliittymän uudelleensijoittelu.
+
+Alettiin tekemään loppudokumenttia ja itsearviointeja.
 
 ## VKO 50
 Projektin palautus ja seminaariesielmä
