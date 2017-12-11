@@ -29,4 +29,6 @@ Kuvien lataaminen puhelimelta ja bittijonon muuttaminen png kuvaksi valokuvakehy
 Alettiin tekemään loppudokumenttia ja itsearviointeja.
 
 ## VKO 50
-Projektin palautus ja seminaariesielmä
+Alkuviikosta keskityttiin viimeisten omainaisuuksien vikojen korjaamiseen ja käyttöliittymän  paranteluun.
+
+Keskiviikkon projekti ja sen loppudokumentaatio palautettiin. Lisäksi seminaarissa esittelimme tekemämme ohjelman, mitä se teki, miten toteutettiin ja miten työ kulku onnistui.
