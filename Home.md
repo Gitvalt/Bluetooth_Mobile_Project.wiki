@@ -7,6 +7,7 @@ Projektin perustana käytetään tekemäämme "Android Development"-kurssin tutk
 https://github.com/Gitvalt/androidDevResearchProject
 
 # Wikin sisältö:
+* [Projektin tiedostot](https://github.com/Gitvalt/Bluetooth_Mobile_Project)
 * [Projektin suunnitelma](https://github.com/Gitvalt/Bluetooth_Mobile_Project/blob/master/Documents/suunnitelma.pdf)
 * [Projektin työnkulku](https://github.com/Gitvalt/Bluetooth_Mobile_Project/wiki/Projektin_tyonkulku)
 
