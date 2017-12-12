@@ -21,14 +21,15 @@ Tällä viikolla työn kehittäminen jäi vähäiseksi. Työn Powerpoint-esitelm
 
 ## VKO 48
 Tällä viikolla olemme keskittyneet Python-osuuteen. Tkinter moduulia käyttäen kuvien näyttäminen tällä hetkellä toimii.
-Projektin dokumentaation ja esityksen tekeminen jatkui.
+Projektin dokumentaation ja esityksen tekeminen jatkui. Tutkittiin miten kuvat voidaan muuttaa sellaiseen muotoon, että niitä olisi helppo lähettää bluetoothin kautta.
 
 ## VKO 49
-Kuvien lataaminen puhelimelta ja bittijonon muuttaminen png kuvaksi valokuvakehyksessä toimii. Korjattiin muutama bugi python osuudesta ja paranneltiin puhelimen ja valokuvakehyksen välistä kommunikaatiota. Puhelin osuuteen tehtiin muutama käyttöliittymän uudelleensijoittelu.
+Kuvien lataaminen puhelimelta ja bittijonon muuttaminen png kuvaksi valokuvakehyksessä toimii. Kuvien lähettäminen kehys-serveriltä puhelimelle vielä vaiheessa. Korjattiin muutama bugi python osuudesta ja paranneltiin puhelimen ja valokuvakehyksen välistä kommunikaatiota. Puhelin osuuteen tehtiin muutama käyttöliittymän uudelleensijoittelu.
 
 Alettiin tekemään loppudokumenttia ja itsearviointeja.
 
 ## VKO 50
-Alkuviikosta keskityttiin viimeisten omainaisuuksien vikojen korjaamiseen ja käyttöliittymän  paranteluun.
+Kuvien lataaminen puhelimeen kehykseltä saatiin toimimaan.
+Alkuviikosta keskityttiin viimeisten ominaisuuksien vikojen korjaamiseen ja käyttöliittymän paranteluun.
 
 Keskiviikkon projekti ja sen loppudokumentaatio palautettiin. Lisäksi seminaarissa esittelimme tekemämme ohjelman, mitä se teki, miten toteutettiin ja miten työ kulku onnistui.
