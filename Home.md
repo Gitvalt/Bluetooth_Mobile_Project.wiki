@@ -10,6 +10,8 @@ https://github.com/Gitvalt/androidDevResearchProject
 * [Projektin tiedostot](https://github.com/Gitvalt/Bluetooth_Mobile_Project)
 * [Projektin suunnitelma](https://github.com/Gitvalt/Bluetooth_Mobile_Project/blob/master/Documents/suunnitelma.pdf)
 * [Projektin työnkulku](https://github.com/Gitvalt/Bluetooth_Mobile_Project/wiki/Projektin_tyonkulku)
+* [Kuvankappauksia](https://github.com/Gitvalt/Bluetooth_Mobile_Project/tree/master/Documents/kuvankaappauksia)
+* [Demo](http://student.labranet.jamk.fi/~K2470/mobile.mp4)
 
 
 # Projekti tiimin jäsenet:
